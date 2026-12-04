@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
+  <title id="title">Common root</title>
+  <desc id="desc">Two branches can be followed to a single source.</desc>
+  <circle cx="90" cy="90" r="74" fill="none" stroke="#461923" stroke-width="4.6"/>
+  <path d="M72.5 161.5V123 M43.8 60V32.3 M130 44V27.8" fill="none" stroke="#461923" stroke-width="4.6" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M68 135V107C68 96 61 91 54 86C45 80 40 73 40 63V58H47.5V63C47.5 70 51 76 58 80C65 84 70 89 73 94C78 82 89 74 102 66C119 56 126 45 126 33H134C134 49 126 63 108 74C88 86 77 94 77 111V135Z" fill="#461923"/>
+  <path d="M103 71C115 66 124 68 135 73" fill="none" stroke="#461923" stroke-width="4.6" stroke-linecap="butt" stroke-linejoin="round"/>
+  <rect x="130.5" y="68.5" width="9" height="9" fill="#EF493A"/>
+</svg>

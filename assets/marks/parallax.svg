@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" color="#202124" role="img" aria-label="Parallax symbol">
+    <path fill="currentColor" d="M20.5 83.75A65 65 0 0 1 150.5 83.75H133.13C133.13 54.32 110.65 30.46 82.93 30.46C53.87 30.46 30.32 52.68 30.32 80.1H79.91V88.79H20.5Z"/>
+    <path fill="currentColor" transform="rotate(180 90 90)" d="M20.5 83.75A65 65 0 0 1 150.5 83.75H133.13C133.13 54.32 110.65 30.46 82.93 30.46C53.87 30.46 30.32 52.68 30.32 80.1H79.91V88.79H20.5Z"/>
+    <rect x="78.91" y="80.1" width="22.17" height="19.8" fill="#7754F3"/>
+</svg>

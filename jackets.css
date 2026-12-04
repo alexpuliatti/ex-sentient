@@ -1,0 +1,37 @@
+.jacket-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: clamp(8px, 1vw, 16px);
+}
+.jacket-pair a { display: block; cursor: zoom-in; }
+.jacket-pair img { width: 100%; height: auto; }
+.jacket-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  border: 0;
+  margin: 0 0 14px;
+  padding: 0;
+}
+.jacket-choices label { cursor: pointer; }
+.jacket-choices span {
+  display: grid;
+  align-items: center;
+  min-height: 44px;
+  padding: 5px 14px;
+  border: 1px solid var(--line);
+  font: 300 .88rem/1.25 var(--typeface);
+}
+.jacket-choices input:checked + span { color: white; background: var(--black); border-color: var(--black); }
+.jacket-choices input:focus-visible + span { outline: 2px solid #315bcc; outline-offset: 2px; }
+@supports selector(:has(input:checked)) {
+  .jacket-panel { display: none; }
+  #jackets:has([value="oblique-cut"]:checked) #jacket-oblique-cut,
+  #jackets:has([value="common-root"]:checked) #jacket-common-root,
+  #jackets:has([value="parallax"]:checked) #jacket-parallax,
+  #jackets:has([value="open-bough"]:checked) #jacket-open-bough { display: block; }
+}
+@media (max-width: 600px) {
+  .jacket-pair { grid-template-columns: 1fr; gap: 16px; }
+  .jacket-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

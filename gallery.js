@@ -88,15 +88,6 @@ reducedMotion.addEventListener('change', () => {
 });
 document.addEventListener('visibilitychange', () => visibleVideos.forEach(syncPlayback));
 
-const sceneButtons = document.querySelectorAll('[data-scene]');
-sceneButtons.forEach(button => button.addEventListener('click', () => {
-  const scene = button.dataset.scene;
-  for (const backdrop of document.querySelectorAll('.backdrop')) {
-    backdrop.src = 'assets/backdrops/' + scene + '.webp';
-    backdrop.alt = 'Ex Sentient on ' + button.textContent.trim().toLowerCase();
-  }
-  sceneButtons.forEach(other => other.setAttribute('aria-pressed', String(other === button)));
-}));
 document.querySelectorAll('[data-color]').forEach(button => {
   button.addEventListener('click', async () => {
     const value = button.dataset.color;
